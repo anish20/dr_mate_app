@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Grocery App</string>
+     <string name="google_maps_key">dummy_google_maps_key_1234567890</string>
+</resources>
